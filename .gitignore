@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node.js
+node_modules/
+.expo/
+dist/
+build/
+
+# Environment and secrets
+.env.*
+!.env.example
+
+# IDE and system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
