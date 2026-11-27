@@ -1,0 +1,22 @@
+StudyMind-AI
+StudyMind-AI est une application mobile destinée aux étudiants. Elle utilise l’intelligence artificielle pour faciliter l’apprentissage et accompagner les étudiants dans leur parcours scolaire.
+
+Structure du projet
+backend/ : API, gestion des comptes et logique métier.
+mobile/ : application mobile.
+mobile/src/ : écrans, composants, API et modules de l’application.
+Fonctionnalités prévues
+Création de compte et connexion sécurisée.
+Assistance intelligente à l’apprentissage.
+Outils d’accompagnement scolaire.
+Version gratuite et version Pro.
+Abonnement Pro envisagé à 5 DH par mois.
+Système de paiement.
+Technologies
+Python pour le backend.
+TypeScript pour l’application mobile.
+Développement
+Le projet est actuellement en cours de développement.
+
+Licence
+À définir.
